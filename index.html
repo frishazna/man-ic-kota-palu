@@ -1,0 +1,1193 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MAN Insan Cendekia Kota Palu — Madrasah Berprestasi, Mandiri dan Islami</title>
+    <meta
+      name="description"
+      content="Website resmi MAN Insan Cendekia Kota Palu — Madrasah Aliyah Negeri berasrama binaan Kementerian Agama RI yang menyeimbangkan penguasaan ilmu pengetahuan dan teknologi dengan iman dan taqwa."
+    />
+    <meta name="theme-color" content="#15375a" />
+    <link rel="icon" type="image/png" href="./assets/logo-man-ic.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="page-root">
+      <!-- 1. TOP BAR / PENGUMUMAN -->
+      <div class="top-bar" id="top">
+        <div class="badge-pengumuman">
+          <img class="svg-icon" src="./assets/icon-bell.svg" alt="" width="14" height="14" />
+          <span class="badge-pengumuman__text">Pengumuman</span>
+        </div>
+        <p class="top-bar__ticker">
+          Pengumuman Kelulusan Angkatan 8 Luveryza TP 2025/2026 &nbsp;&nbsp;•&nbsp;&nbsp; Seleksi Nasional Murid Baru MAN IC Kota Palu TA 2026/2027 &nbsp;&nbsp;•&nbsp;&nbsp; Selamat Datang di MAN Insan Cendekia Kota Palu
+        </p>
+        <a class="top-bar__phone" href="tel:081245317915">0812 4531 7915</a>
+      </div>
+
+      <!-- 2. NAVBAR -->
+      <header class="navbar" id="navbar">
+        <a class="navbar__logo" href="#top">
+          <div class="navbar__logo-img-wrap">
+            <img
+              class="navbar__logo-img"
+              src="./assets/logo-man-ic.png"
+              alt="Logo MAN Insan Cendekia Kota Palu"
+            />
+          </div>
+          <div class="navbar__logo-text">
+            <span class="navbar__logo-title">MAN Insan Cendekia</span>
+            <span class="navbar__logo-sub">Kota Palu</span>
+          </div>
+        </a>
+
+        <nav class="navbar__menu" id="navbar-menu" aria-label="Navigasi Utama">
+          <a href="#top" class="navbar__item navbar__item--active">Home</a>
+
+          <div class="navbar__item-wrap">
+            <button type="button" class="navbar__item" data-dropdown-trigger aria-expanded="false">
+              <span>Profil</span>
+              <img class="svg-icon navbar__chev" src="./assets/icon-chev.svg" alt="" width="14" height="14" />
+            </button>
+            <div class="navbar__dropdown" hidden>
+              <a class="navbar__dropdown-link" href="#sambutan">Sambutan Kepala Madrasah</a>
+              <a class="navbar__dropdown-link" href="#hero">Visi &amp; Misi</a>
+              <a class="navbar__dropdown-link" href="#guru-staf">Guru &amp; Staf Madrasah</a>
+            </div>
+          </div>
+
+          <a href="#berita" class="navbar__item">Berita</a>
+          <a href="#prestasi" class="navbar__item">Prestasi Siswa</a>
+
+          <div class="navbar__item-wrap">
+            <button type="button" class="navbar__item" data-dropdown-trigger aria-expanded="false">
+              <span>Layanan</span>
+              <img class="svg-icon navbar__chev" src="./assets/icon-chev.svg" alt="" width="14" height="14" />
+            </button>
+            <div class="navbar__dropdown" hidden>
+              <a class="navbar__dropdown-link" href="#layanan-cepat">Standar Pelayanan &amp; E-Layanan</a>
+              <a class="navbar__dropdown-link" href="#jajak-pendapat">Survei Kepuasan Masyarakat</a>
+              <a class="navbar__dropdown-link" href="#agenda">Agenda Madrasah</a>
+              <a class="navbar__dropdown-link" href="#tautan-terkait">Bank Data Publik</a>
+            </div>
+          </div>
+
+          <div class="navbar__item-wrap">
+            <button type="button" class="navbar__item" data-dropdown-trigger aria-expanded="false">
+              <span>Zona Integritas</span>
+              <img class="svg-icon navbar__chev" src="./assets/icon-chev.svg" alt="" width="14" height="14" />
+            </button>
+            <div class="navbar__dropdown" hidden>
+              <a class="navbar__dropdown-link" href="#zona-integritas">Komitmen WBK &amp; WBBM</a>
+              <a class="navbar__dropdown-link" href="#zona-integritas">Evidence Zona Integritas</a>
+            </div>
+          </div>
+
+          <div class="navbar__item-wrap">
+            <button type="button" class="navbar__item" data-dropdown-trigger aria-expanded="false">
+              <span>Galeri</span>
+              <img class="svg-icon navbar__chev" src="./assets/icon-chev.svg" alt="" width="14" height="14" />
+            </button>
+            <div class="navbar__dropdown" hidden>
+              <a class="navbar__dropdown-link" href="#infografis">Infografis Prestasi</a>
+              <a class="navbar__dropdown-link" href="#galeri-foto">Galeri Foto</a>
+              <a class="navbar__dropdown-link" href="#video-terbaru">Video Terbaru</a>
+            </div>
+          </div>
+
+          <a href="#tautan-terkait" class="navbar__item">E-Book</a>
+        </nav>
+
+        <div class="navbar__actions">
+          <button
+            type="button"
+            class="search-btn"
+            id="search-open-btn"
+            aria-label="Cari informasi madrasah"
+          >
+            <img class="svg-icon" src="./assets/icon-search.svg" alt="" width="20" height="20" />
+          </button>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <!-- 3. HERO -->
+        <section class="hero" id="hero">
+          <div class="hero__decor-1">
+            <img class="svg-icon" src="./assets/decor-1.svg" alt="" />
+          </div>
+          <div class="hero__decor-2">
+            <img class="svg-icon" src="./assets/decor-2.svg" alt="" />
+          </div>
+
+          <div class="hero__text">
+            <div class="hero__pill">
+              <img
+                class="svg-icon"
+                src="./assets/icon-shield-mint.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+              <span class="hero__pill-text">Seleksi Nasional Murid Baru 2026/2027</span>
+            </div>
+
+            <h1 class="hero__title">Madrasah Berprestasi, Mandiri dan Islami</h1>
+
+            <p class="hero__subtitle">
+              Madrasah Aliyah Negeri berasrama binaan Kementerian Agama RI yang menyeimbangkan
+              penguasaan ilmu pengetahuan dan teknologi dengan iman dan taqwa.
+            </p>
+
+            <div class="hero__cta-row">
+              <a class="btn-hero-primary" href="#berita">
+                <span>Info Seleksi Murid Baru</span>
+                <img
+                  class="svg-icon"
+                  src="./assets/icon-arrow-navy.svg"
+                  alt=""
+                  width="18"
+                  height="18"
+                />
+              </a>
+              <a class="btn-hero-secondary" href="#sambutan">Profil Madrasah</a>
+            </div>
+
+            <div class="hero__highlights">
+              <div class="hero__stat">
+                <span class="hero__stat-title">Berasrama</span>
+                <span class="hero__stat-sub">Boarding school</span>
+              </div>
+              <div class="hero__stat">
+                <span class="hero__stat-title">Zona Integritas</span>
+                <span class="hero__stat-sub">Menuju WBK &amp; WBBM</span>
+              </div>
+              <div class="hero__stat">
+                <span class="hero__stat-title">Kemenag RI</span>
+                <span class="hero__stat-sub">Dibina langsung</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero__visual-bg">
+              <img
+                class="hero__visual-img"
+                src="./assets/hero-campus.png"
+                alt="Gedung MAN Insan Cendekia Kota Palu"
+              />
+            </div>
+            <div class="hero__floating-card">
+              <div class="hero__floating-row">
+                <div class="hero__floating-icon">
+                  <img
+                    class="svg-icon"
+                    src="./assets/icon-shield-teal.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  />
+                </div>
+                <div>
+                  <p class="hero__floating-title">Zona Integritas</p>
+                  <p class="hero__floating-sub">Tolak Gratifikasi • Bebas Korupsi</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. LAYANAN CEPAT -->
+        <section class="quick-services" id="layanan-cepat" aria-label="Layanan Cepat">
+          <a class="quick-card" href="#zona-integritas">
+            <div class="quick-card__icon-wrap">
+              <img class="svg-icon" src="./assets/icon-msg.svg" alt="" width="26" height="26" />
+            </div>
+            <h2 class="quick-card__title">Layanan</h2>
+            <p class="quick-card__desc">Standar pelayanan &amp; e-layanan</p>
+            <span class="quick-card__link">
+              <span>Buka</span>
+              <img
+                class="svg-icon"
+                src="./assets/icon-arrow-teal.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </span>
+          </a>
+
+          <a class="quick-card" href="#jajak-pendapat">
+            <div class="quick-card__icon-wrap">
+              <img class="svg-icon" src="./assets/icon-clip.svg" alt="" width="26" height="26" />
+            </div>
+            <h2 class="quick-card__title">Survei</h2>
+            <p class="quick-card__desc">Kepuasan pelayanan masyarakat</p>
+            <span class="quick-card__link">
+              <span>Buka</span>
+              <img
+                class="svg-icon"
+                src="./assets/icon-arrow-teal.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </span>
+          </a>
+
+          <a class="quick-card" href="#agenda">
+            <div class="quick-card__icon-wrap">
+              <img class="svg-icon" src="./assets/icon-cal.svg" alt="" width="26" height="26" />
+            </div>
+            <h2 class="quick-card__title">Agenda</h2>
+            <p class="quick-card__desc">Jadwal &amp; kegiatan madrasah</p>
+            <span class="quick-card__link">
+              <span>Buka</span>
+              <img
+                class="svg-icon"
+                src="./assets/icon-arrow-teal.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </span>
+          </a>
+
+          <a class="quick-card" href="#tautan-terkait">
+            <div class="quick-card__icon-wrap">
+              <img class="svg-icon" src="./assets/icon-db.svg" alt="" width="26" height="26" />
+            </div>
+            <h2 class="quick-card__title">Bank Data</h2>
+            <p class="quick-card__desc">Dokumen &amp; data publik</p>
+            <span class="quick-card__link">
+              <span>Buka</span>
+              <img
+                class="svg-icon"
+                src="./assets/icon-arrow-teal.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </span>
+          </a>
+        </section>
+
+        <!-- 5. BERITA TERKINI -->
+        <section class="section-block" id="berita">
+          <div class="section-header">
+            <div class="section-header__titles">
+              <span class="section-eyebrow">KABAR MADRASAH</span>
+              <h2 class="section-title">Berita Terkini</h2>
+            </div>
+            <button
+              type="button"
+              class="section-pill-btn"
+              data-news-trigger
+              data-news-category="Info Madrasah"
+              data-news-date="25 November 2026"
+              data-news-title="Khidmat dan Penuh Apresiasi, MAN IC Kota Palu Peringati Hari Guru Nasional 2026"
+              data-news-excerpt="Madrasah Aliyah Negeri (MAN) Insan Cendekia (IC) Kota Palu menggelar upacara peringatan Hari Guru Tahun 2026 pada Rabu (25/11/2026) dengan penuh khidmat dan semangat kebersamaan."
+              data-news-author="Ana Muslimah"
+            >
+              <span>Lihat semua berita</span>
+              <img
+                class="svg-icon"
+                src="./assets/icon-arrow-dark.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </button>
+          </div>
+
+          <div class="news-grid">
+            <button
+              type="button"
+              class="news-main"
+              data-news-trigger
+              data-news-category="Info Madrasah"
+              data-news-date="25 November 2026"
+              data-news-title="Khidmat dan Penuh Apresiasi, MAN IC Kota Palu Peringati Hari Guru Nasional 2026"
+              data-news-excerpt="Madrasah Aliyah Negeri (MAN) Insan Cendekia (IC) Kota Palu menggelar upacara peringatan Hari Guru Tahun 2026 pada Rabu (25/11/2026) dengan penuh khidmat dan semangat kebersamaan."
+              data-news-author="Ana Muslimah"
+            >
+              <div class="news-main__photo-wrap">
+                <img
+                  class="news-main__photo"
+                  src="./assets/berita-utama.png"
+                  alt="Khidmat dan Penuh Apresiasi, MAN IC Kota Palu Peringati Hari Guru Nasional 2026"
+                />
+              </div>
+              <div class="news-main__body">
+                <div class="news-main__meta">
+                  <span class="news-main__tag">Info Madrasah</span>
+                  <span class="news-main__date">25 November 2026</span>
+                </div>
+                <h3 class="news-main__title">
+                  Khidmat dan Penuh Apresiasi, MAN IC Kota Palu Peringati Hari Guru Nasional 2026
+                </h3>
+                <p class="news-main__excerpt">
+                  Madrasah Aliyah Negeri (MAN) Insan Cendekia (IC) Kota Palu menggelar upacara
+                  peringatan Hari Guru Tahun 2026 pada Rabu (25/11/2026) dengan penuh khidmat dan
+                  semangat kebersamaan.
+                </p>
+                <div class="news-main__author">
+                  <div class="news-main__avatar">
+                    <img
+                      class="svg-icon"
+                      src="./assets/icon-user-sm.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                  </div>
+                  <span class="news-main__author-name">Ana Muslimah</span>
+                </div>
+              </div>
+            </button>
+
+            <div class="news-list">
+              <button
+                type="button"
+                class="news-item"
+                data-news-trigger
+                data-news-category="Berita Madrasah"
+                data-news-date="18 November 2026"
+                data-news-title="Gelar Seminar Riset Homestay 2026, MAN IC Kota Palu Uji Ketajaman Analisis 16 Tim Peneliti Muda"
+              >
+                <div class="news-item__thumb">
+                  <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                </div>
+                <div class="news-item__body">
+                  <span class="news-item__date">18 November 2026</span>
+                  <h3 class="news-item__title">
+                    Gelar Seminar Riset Homestay 2026, MAN IC Kota Palu Uji Ketajaman Analisis 16 Tim
+                    Peneliti Muda
+                  </h3>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="news-item"
+                data-news-trigger
+                data-news-category="Berita Madrasah"
+                data-news-date="17 November 2026"
+                data-news-title="Siapkan Ekosistem Ujian Tanpa Kendala, Proktor dan Teknisi MAN IC Kota Palu Ikuti Pelatihan Intensif"
+              >
+                <div class="news-item__thumb">
+                  <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                </div>
+                <div class="news-item__body">
+                  <span class="news-item__date">17 November 2026</span>
+                  <h3 class="news-item__title">
+                    Siapkan Ekosistem Ujian Tanpa Kendala, Proktor dan Teknisi MAN IC Kota Palu
+                    Ikuti Pelatihan Intensif
+                  </h3>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="news-item"
+                data-news-trigger
+                data-news-category="Berita Madrasah"
+                data-news-date="16 November 2026"
+                data-news-title="Mantapkan Persiapan Asesmen Sumatif 2026/2027, MAN IC Palu Gelar Bimtek Pembelajaran Adaptif dan Ujian Digital"
+              >
+                <div class="news-item__thumb">
+                  <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                </div>
+                <div class="news-item__body">
+                  <span class="news-item__date">16 November 2026</span>
+                  <h3 class="news-item__title">
+                    Mantapkan Persiapan Asesmen Sumatif 2026/2027, MAN IC Palu Gelar Bimtek
+                    Pembelajaran Adaptif dan Ujian Digital
+                  </h3>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="news-item"
+                data-news-trigger
+                data-news-category="Berita Madrasah"
+                data-news-date="10 November 2026"
+                data-news-title="Akhir Pekan Penuh Haru dan Makna, MAN IC Kota Palu Resmi Tutup Kegiatan Homestay di Desa Salubomba"
+              >
+                <div class="news-item__thumb">
+                  <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                </div>
+                <div class="news-item__body">
+                  <span class="news-item__date">10 November 2026</span>
+                  <h3 class="news-item__title">
+                    Akhir Pekan Penuh Haru dan Makna, MAN IC Kota Palu Resmi Tutup Kegiatan Homestay
+                    di Desa Salubomba
+                  </h3>
+                </div>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. SAMBUTAN, AGENDA & JAJAK PENDAPAT -->
+        <section class="sambutan-section" id="sambutan">
+          <div class="sambutan-grid">
+            <article class="sambutan-card">
+              <div class="sambutan-card__photo-wrap">
+                <img
+                  class="sambutan-card__photo"
+                  src="./assets/kepala-madrasah.png"
+                  alt="Hj. Mardiati Rosmah, S.Ag., M.Ag"
+                />
+              </div>
+              <div class="sambutan-card__body">
+                <div class="sambutan-card__quote-box">
+                  <img
+                    class="svg-icon"
+                    src="./assets/icon-quote.svg"
+                    alt=""
+                    width="22"
+                    height="22"
+                  />
+                </div>
+                <span class="sambutan-card__eyebrow">SAMBUTAN KEPALA MADRASAH</span>
+                <h2 class="sambutan-card__heading">
+                  Wujud tanggung jawab kami dalam meningkatkan pelayanan kepada masyarakat.
+                </h2>
+                <p class="sambutan-card__text">
+                  Website ini menjadi sarana publikasi informasi dan gambaran madrasah, serta media
+                  komunikasi yang efektif, akurat dan akuntabel. Kritik dan saran sangat kami
+                  harapkan.
+                </p>
+                <div class="sambutan-card__sig">
+                  <span class="sambutan-card__name">Hj. Mardiati Rosmah, S.Ag., M.Ag</span>
+                  <span class="sambutan-card__role">Kepala Madrasah</span>
+                </div>
+              </div>
+            </article>
+
+            <aside class="sidebar-widgets">
+              <div class="widget-card widget-card--agenda" id="agenda">
+                <div class="widget-card__header">
+                  <div class="widget-card__icon-box">
+                    <img
+                      class="svg-icon"
+                      src="./assets/icon-cal-agenda.svg"
+                      alt=""
+                      width="20"
+                      height="20"
+                    />
+                  </div>
+                  <h3 class="widget-card__title">Agenda</h3>
+                </div>
+                <div class="agenda-empty">
+                  <p class="agenda-empty__title">Belum ada jadwal &amp; agenda</p>
+                  <p class="agenda-empty__desc">Agenda kegiatan madrasah akan tampil di sini.</p>
+                </div>
+              </div>
+
+              <div class="widget-card" id="jajak-pendapat">
+                <div class="widget-card__header">
+                  <div class="widget-card__icon-box">
+                    <img
+                      class="svg-icon"
+                      src="./assets/icon-chart.svg"
+                      alt=""
+                      width="20"
+                      height="20"
+                    />
+                  </div>
+                  <h3 class="widget-card__title">Jajak Pendapat</h3>
+                </div>
+
+                <p class="poll-question">
+                  Bagaimana pelayanan dan kinerja MAN IC Kota Palu menurut Anda?
+                </p>
+
+                <div
+                  class="poll-options"
+                  id="poll-options"
+                  role="radiogroup"
+                  aria-label="Jajak Pendapat"
+                >
+                  <button
+                    type="button"
+                    role="radio"
+                    aria-checked="true"
+                    class="poll-option poll-option--selected"
+                    data-poll-option="sangat-baik"
+                  >
+                    <img
+                      class="svg-icon"
+                      src="./assets/radio-checked.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                    <span class="poll-option__label">Sangat Baik</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    role="radio"
+                    aria-checked="false"
+                    class="poll-option"
+                    data-poll-option="baik"
+                  >
+                    <img
+                      class="svg-icon"
+                      src="./assets/radio-unchecked.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                    <span class="poll-option__label">Baik</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    role="radio"
+                    aria-checked="false"
+                    class="poll-option"
+                    data-poll-option="cukup-baik"
+                  >
+                    <img
+                      class="svg-icon"
+                      src="./assets/radio-unchecked.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                    <span class="poll-option__label">Cukup Baik</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    role="radio"
+                    aria-checked="false"
+                    class="poll-option"
+                    data-poll-option="belum-tahu"
+                  >
+                    <img
+                      class="svg-icon"
+                      src="./assets/radio-unchecked.svg"
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                    <span class="poll-option__label">Belum Tahu</span>
+                  </button>
+                </div>
+
+                <div class="poll-results" id="poll-results" hidden></div>
+
+                <div class="poll-actions">
+                  <button type="button" class="poll-btn-primary" id="poll-submit-btn">Pilih</button>
+                  <button type="button" class="poll-btn-secondary" id="poll-toggle-btn">
+                    Lihat Hasil
+                  </button>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- 7. GURU & STAF -->
+        <section class="section-block" id="guru-staf">
+          <div class="section-header">
+            <div class="section-header__titles">
+              <span class="section-eyebrow">TIM PENGAJAR</span>
+              <h2 class="section-title">Guru dan Staf Madrasah</h2>
+            </div>
+            <a class="section-pill-btn" href="#guru-staf">
+              <span>Lihat semuanya</span>
+              <img
+                class="svg-icon"
+                src="./assets/icon-arrow-dark.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </a>
+          </div>
+
+          <div class="teachers-grid">
+            <article class="teacher-card">
+              <div class="teacher-card__avatar teacher-card__avatar--teal-mint">
+                <img class="svg-icon" src="./assets/icon-user-lg.svg" alt="" width="48" height="48" />
+              </div>
+              <h3 class="teacher-card__name">Dr. Hj. Mardiati Rosmah, S.Ag., M.Ag</h3>
+              <span class="teacher-card__badge teacher-card__badge--principal">
+                Kepala Madrasah
+              </span>
+            </article>
+
+            <article class="teacher-card">
+              <div class="teacher-card__avatar teacher-card__avatar--mint-cream">
+                <img class="svg-icon" src="./assets/icon-user-lg.svg" alt="" width="48" height="48" />
+              </div>
+              <h3 class="teacher-card__name">Januar Rachman, S.Pd, M.Pd</h3>
+              <span class="teacher-card__badge teacher-card__badge--staff">Guru &amp; Staf</span>
+            </article>
+
+            <article class="teacher-card">
+              <div class="teacher-card__avatar teacher-card__avatar--teal-mint">
+                <img class="svg-icon" src="./assets/icon-user-lg.svg" alt="" width="48" height="48" />
+              </div>
+              <h3 class="teacher-card__name">Rahmi Pertiwi, S.Pd</h3>
+              <span class="teacher-card__badge teacher-card__badge--staff">Guru &amp; Staf</span>
+            </article>
+
+            <article class="teacher-card">
+              <div class="teacher-card__avatar teacher-card__avatar--mint-cream">
+                <img class="svg-icon" src="./assets/icon-user-lg.svg" alt="" width="48" height="48" />
+              </div>
+              <h3 class="teacher-card__name">Aminuddin, S.Pd.Gr</h3>
+              <span class="teacher-card__badge teacher-card__badge--staff">Guru &amp; Staf</span>
+            </article>
+          </div>
+        </section>
+
+        <!-- 8. ZONA INTEGRITAS -->
+        <section class="zi-section" id="zona-integritas">
+          <div class="zi-banner">
+            <div class="zi-banner__content">
+              <div class="zi-pill">
+                <img
+                  class="svg-icon"
+                  src="./assets/icon-shield-white.svg"
+                  alt=""
+                  width="16"
+                  height="16"
+                />
+                <span class="zi-pill__text">Tolak Gratifikasi</span>
+              </div>
+
+              <h2 class="zi-title">Zona Integritas: Komitmen Menuju Pelayanan Prima</h2>
+
+              <p class="zi-desc">
+                MAN Insan Cendekia Kota Palu berkomitmen menuju Wilayah Bebas dari Korupsi (WBK) dan
+                Wilayah Birokrasi Bersih Melayani (WBBM).
+              </p>
+
+              <div class="zi-check-item">
+                <div class="zi-check-icon">
+                  <img class="svg-icon" src="./assets/icon-check.svg" alt="" width="14" height="14" />
+                </div>
+                <span class="zi-check-text">Mewujudkan pelayanan publik yang berkualitas</span>
+              </div>
+
+              <div class="zi-check-item">
+                <div class="zi-check-icon">
+                  <img class="svg-icon" src="./assets/icon-check.svg" alt="" width="14" height="14" />
+                </div>
+                <span class="zi-check-text">Menghapus praktik korupsi, kolusi dan nepotisme</span>
+              </div>
+
+              <div class="zi-check-item">
+                <div class="zi-check-icon">
+                  <img class="svg-icon" src="./assets/icon-check.svg" alt="" width="14" height="14" />
+                </div>
+                <span class="zi-check-text">
+                  Meningkatkan kepercayaan masyarakat terhadap institusi
+                </span>
+              </div>
+
+              <a class="zi-cta" href="#tautan-terkait">
+                <span>Lihat Evidence Zona Integritas</span>
+                <img
+                  class="svg-icon"
+                  src="./assets/icon-arrow-white.svg"
+                  alt=""
+                  width="18"
+                  height="18"
+                />
+              </a>
+            </div>
+
+            <div class="zi-poster">
+              <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+              <span class="placeholder-label placeholder-label--light">Poster Zona Integritas</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 9. BERITA PRESTASI -->
+        <section class="section-block" id="prestasi">
+          <div class="section-header">
+            <div class="section-header__titles">
+              <span class="section-eyebrow">PRESTASI SISWA</span>
+              <h2 class="section-title">Berita Prestasi Terkini</h2>
+            </div>
+            <a class="section-pill-btn" href="#prestasi">
+              <span>Semua prestasi</span>
+              <img
+                class="svg-icon"
+                src="./assets/icon-arrow-dark.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </a>
+          </div>
+
+          <div class="achievements-grid">
+            <article class="achievement-card">
+              <div class="achievement-card__photo">
+                <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                <span class="placeholder-label placeholder-label--light">Foto Prestasi</span>
+              </div>
+              <div class="achievement-card__body">
+                <div class="achievement-card__meta">
+                  <img
+                    class="svg-icon"
+                    src="./assets/icon-trophy.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <span class="achievement-card__date">21 Juli 2026</span>
+                </div>
+                <h3 class="achievement-card__title">
+                  Bertabur Prestasi dan Semangat Juang: Upacara Senin di MAN IC Kota Palu Diwarnai
+                  Apresiasi Capaian Nasional
+                </h3>
+                <p class="achievement-card__excerpt">
+                  Suasana pelaksanaan upacara bendera di MAN Insan Cendekia (IC) Kota Palu pada Senin
+                  (20/7/2026) berl…
+                </p>
+              </div>
+            </article>
+
+            <article class="achievement-card">
+              <div class="achievement-card__photo">
+                <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                <span class="placeholder-label placeholder-label--light">Foto Prestasi</span>
+              </div>
+              <div class="achievement-card__body">
+                <div class="achievement-card__meta">
+                  <img
+                    class="svg-icon"
+                    src="./assets/icon-trophy.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <span class="achievement-card__date">06 Juni 2026</span>
+                </div>
+                <h3 class="achievement-card__title">
+                  Kakanwil Kemenag Sulteng Letakkan Batu Pertama Asrama MAN IC Palu: Harus Tahan
+                  Gempa dan Berkualitas!
+                </h3>
+                <p class="achievement-card__excerpt">
+                  Langkah strategis dalam meningkatkan mutu pendidikan berbasis keasramaan di
+                  Sulawesi Tengah kembali …
+                </p>
+              </div>
+            </article>
+
+            <article class="achievement-card">
+              <div class="achievement-card__photo">
+                <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                <span class="placeholder-label placeholder-label--light">Foto Prestasi</span>
+              </div>
+              <div class="achievement-card__body">
+                <div class="achievement-card__meta">
+                  <img
+                    class="svg-icon"
+                    src="./assets/icon-trophy.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <span class="achievement-card__date">27 Oktober 2024</span>
+                </div>
+                <h3 class="achievement-card__title">
+                  Memperingati Bulan Bahasa, MAN IC Kota Palu Melaksanakan Berbagai Lomba yang
+                  Menarik dan Edukatif
+                </h3>
+                <p class="achievement-card__excerpt">
+                  Dalam rangka memperingati Bulan Bahasa dan Hari Sumpah Pemuda tahun 2024 yang
+                  jatuh pada 28 Oktober …
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10. INFOGRAFIS -->
+        <section class="infografis-section" id="infografis">
+          <div class="section-header">
+            <div class="section-header__titles">
+              <span class="section-eyebrow">GALERI PRESTASI</span>
+              <h2 class="section-title">Infografis</h2>
+            </div>
+          </div>
+
+          <div class="infografis-grid">
+            <div class="infografis-poster-wrap">
+              <div class="infografis-poster infografis-poster--1">
+                <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                <span class="placeholder-label placeholder-label--light">
+                  Infografis Prestasi 1
+                </span>
+              </div>
+            </div>
+
+            <div class="infografis-poster-wrap">
+              <div class="infografis-poster infografis-poster--2">
+                <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                <span class="placeholder-label placeholder-label--light">
+                  Infografis Prestasi 2
+                </span>
+              </div>
+            </div>
+
+            <div class="infografis-poster-wrap">
+              <div class="infografis-poster infografis-poster--3">
+                <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                <span class="placeholder-label placeholder-label--navy">
+                  Infografis Prestasi 3
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 11. GALERI FOTO -->
+        <section class="section-block" id="galeri-foto">
+          <div class="section-header">
+            <div class="section-header__titles">
+              <span class="section-eyebrow">DOKUMENTASI</span>
+              <h2 class="section-title">Galeri Foto</h2>
+            </div>
+            <a class="section-pill-btn" href="#galeri-foto">
+              <span>Selengkapnya</span>
+              <img
+                class="svg-icon"
+                src="./assets/icon-arrow-dark.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </a>
+          </div>
+
+          <div class="gallery-bento">
+            <div class="gallery-tile gallery-tile--large">
+              <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+              <span class="placeholder-label placeholder-label--light">Kegiatan Madrasah</span>
+            </div>
+
+            <div class="gallery-right">
+              <div class="gallery-row">
+                <div class="gallery-tile gallery-tile--small gallery-tile--teal-mint">
+                  <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                  <span class="placeholder-label placeholder-label--light">Kegiatan Madrasah</span>
+                </div>
+                <div class="gallery-tile gallery-tile--small gallery-tile--mint-cream">
+                  <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                  <span class="placeholder-label placeholder-label--light">Kegiatan Madrasah</span>
+                </div>
+              </div>
+
+              <div class="gallery-row">
+                <div class="gallery-tile gallery-tile--small gallery-tile--mint-cream">
+                  <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                  <span class="placeholder-label placeholder-label--light">Kegiatan Madrasah</span>
+                </div>
+                <div class="gallery-tile gallery-tile--small gallery-tile--teal-mint">
+                  <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                  <span class="placeholder-label placeholder-label--light">Kegiatan Madrasah</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 12. VIDEO TERBARU -->
+        <section class="section-block" id="video-terbaru">
+          <div class="section-header">
+            <div class="section-header__titles">
+              <span class="section-eyebrow">KANAL YOUTUBE</span>
+              <h2 class="section-title">Video Terbaru</h2>
+            </div>
+            <a class="section-pill-btn" href="#video-terbaru">
+              <span>Selengkapnya</span>
+              <img
+                class="svg-icon"
+                src="./assets/icon-arrow-dark.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </a>
+          </div>
+
+          <div class="video-grid">
+            <button
+              type="button"
+              class="video-card"
+              data-video-title="Studi Kolaborasi MAN IC Kota Palu 2026"
+            >
+              <div class="video-card__thumb video-card__thumb--navy-teal">
+                <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                <div class="video-card__play">
+                  <img class="svg-icon" src="./assets/icon-play.svg" alt="" width="22" height="22" />
+                </div>
+              </div>
+              <h3 class="video-card__title">Studi Kolaborasi MAN IC Kota Palu 2026</h3>
+            </button>
+
+            <button
+              type="button"
+              class="video-card"
+              data-video-title="MAN Insan Cendekia Kota Palu - Selamat Hari Raya Idul Fitri 1447 H"
+            >
+              <div class="video-card__thumb video-card__thumb--teal-mint">
+                <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                <div class="video-card__play">
+                  <img class="svg-icon" src="./assets/icon-play.svg" alt="" width="22" height="22" />
+                </div>
+              </div>
+              <h3 class="video-card__title">
+                MAN Insan Cendekia Kota Palu - Selamat Hari Raya Idul Fitri 1447 H
+              </h3>
+            </button>
+
+            <button
+              type="button"
+              class="video-card"
+              data-video-title='LIGHT UP Ep: 6 "Satu Ilmu, Sejuta Cahaya" bersama Ghanjar Zaskhy Putra'
+            >
+              <div class="video-card__thumb video-card__thumb--navy-teal">
+                <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+                <div class="video-card__play">
+                  <img class="svg-icon" src="./assets/icon-play.svg" alt="" width="22" height="22" />
+                </div>
+              </div>
+              <h3 class="video-card__title">
+                LIGHT UP Ep: 6 "Satu Ilmu, Sejuta Cahaya" bersama Ghanjar Zaskhy Putra
+              </h3>
+            </button>
+          </div>
+        </section>
+
+        <!-- 13. TAUTAN TERKAIT -->
+        <section class="links-section" id="tautan-terkait">
+          <span class="links-eyebrow">TAUTAN TERKAIT</span>
+          <div class="links-grid">
+            <a
+              class="link-pill"
+              href="https://sulteng.kemenag.go.id"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <img class="svg-icon" src="./assets/icon-link.svg" alt="" width="18" height="18" />
+              <span>Kemenag Sulteng</span>
+            </a>
+            <a
+              class="link-pill"
+              href="https://pusaka.kemenag.go.id"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <img class="svg-icon" src="./assets/icon-link.svg" alt="" width="18" height="18" />
+              <span>Pusaka Kemenag</span>
+            </a>
+            <a class="link-pill" href="https://sultengprov.go.id" target="_blank" rel="noreferrer">
+              <img class="svg-icon" src="./assets/icon-link.svg" alt="" width="18" height="18" />
+              <span>Pemprov Sulteng</span>
+            </a>
+            <a class="link-pill" href="https://palukota.go.id" target="_blank" rel="noreferrer">
+              <img class="svg-icon" src="./assets/icon-link.svg" alt="" width="18" height="18" />
+              <span>Pemkot Palu</span>
+            </a>
+            <a class="link-pill" href="https://www.lapor.go.id" target="_blank" rel="noreferrer">
+              <img class="svg-icon" src="./assets/icon-link.svg" alt="" width="18" height="18" />
+              <span>LAPOR!</span>
+            </a>
+            <a class="link-pill" href="https://sippn.menpan.go.id" target="_blank" rel="noreferrer">
+              <img class="svg-icon" src="./assets/icon-link.svg" alt="" width="18" height="18" />
+              <span>SIPPN</span>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <!-- 14. FOOTER -->
+      <footer class="footer" id="kontak">
+        <div class="footer__top">
+          <div class="footer__brand-col">
+            <div class="footer__logo-row">
+              <div class="footer__cap-box">
+                <img class="svg-icon" src="./assets/icon-cap.svg" alt="" width="26" height="26" />
+              </div>
+              <div>
+                <p class="footer__brand-name">MAN Insan Cendekia</p>
+                <p class="footer__brand-city">Kota Palu</p>
+              </div>
+            </div>
+
+            <p class="footer__tagline">Madrasah Berprestasi, Mandiri dan Islami.</p>
+
+            <div class="footer__socials">
+              <a
+                class="footer__social-btn"
+                href="#kontak"
+                aria-label="Facebook MAN IC Kota Palu"
+              >
+                <img class="svg-icon" src="./assets/icon-fb.svg" alt="" width="20" height="20" />
+              </a>
+              <a
+                class="footer__social-btn"
+                href="#kontak"
+                aria-label="Instagram MAN IC Kota Palu"
+              >
+                <img class="svg-icon" src="./assets/icon-ig.svg" alt="" width="20" height="20" />
+              </a>
+              <a
+                class="footer__social-btn"
+                href="#video-terbaru"
+                aria-label="YouTube MAN IC Kota Palu"
+              >
+                <img class="svg-icon" src="./assets/icon-yt.svg" alt="" width="20" height="20" />
+              </a>
+            </div>
+          </div>
+
+          <div class="footer__contact-col">
+            <h2 class="footer__heading">Kontak Kami</h2>
+            <div class="footer__contact-row">
+              <img class="svg-icon" src="./assets/icon-pin.svg" alt="" width="18" height="18" />
+              <p class="footer__contact-text">
+                Jl. Bukit Tunggal, RT.03/RW.3, Kel. Mamboro, Kec. Palu Utara, Kota Palu, Sulawesi
+                Tengah
+              </p>
+            </div>
+            <div class="footer__contact-row">
+              <img class="svg-icon" src="./assets/icon-phone.svg" alt="" width="18" height="18" />
+              <p class="footer__contact-text">0812 4531 7915 / 0812 4540 0110</p>
+            </div>
+            <div class="footer__contact-row">
+              <img class="svg-icon" src="./assets/icon-mail.svg" alt="" width="18" height="18" />
+              <a class="footer__contact-text" href="mailto:manickopa@gmail.com">
+                manickopa@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="footer__map-col">
+            <h2 class="footer__heading">Lokasi Madrasah</h2>
+            <a
+              class="footer__map-box"
+              href="https://maps.google.com/?q=MAN+Insan+Cendekia+Kota+Palu"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <img class="svg-icon" src="./assets/icon-img.svg" alt="" width="28" height="28" />
+              <span class="placeholder-label placeholder-label--light">[ Embed Google Maps ]</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__divider"></div>
+
+        <div class="footer__bottom">
+          <p class="footer__copy">Hak Cipta © 2026 MAN IC Kota Palu</p>
+          <nav class="footer__nav" aria-label="Navigasi Footer">
+            <a href="#top">Home</a>
+            <a href="#tautan-terkait">DIP</a>
+            <a href="#berita">Berita</a>
+            <a href="#kontak">Kontak</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
+
+    <!-- SEARCH MODAL -->
+    <div
+      class="modal-backdrop"
+      id="search-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Pencarian"
+      hidden
+    >
+      <div class="modal-panel">
+        <div class="modal-header">
+          <h2 class="modal-title">Cari di MAN IC Kota Palu</h2>
+          <button type="button" class="modal-close" data-modal-close aria-label="Tutup">✕</button>
+        </div>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Cari berita, prestasi, guru, atau layanan..."
+        />
+        <div class="search-results" id="search-results"></div>
+      </div>
+    </div>
+
+    <!-- NEWS DETAIL MODAL -->
+    <div
+      class="modal-backdrop"
+      id="news-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="news-modal-title"
+      hidden
+    >
+      <div class="modal-panel">
+        <div class="modal-header">
+          <span class="news-main__tag" id="news-modal-tag">Info Madrasah</span>
+          <button type="button" class="modal-close" data-modal-close aria-label="Tutup">✕</button>
+        </div>
+        <h2 class="modal-title" id="news-modal-title"></h2>
+        <p class="news-main__date" id="news-modal-date"></p>
+        <p class="news-main__excerpt" id="news-modal-excerpt"></p>
+        <p class="news-main__author-name" id="news-modal-author" hidden></p>
+      </div>
+    </div>
+
+    <!-- VIDEO MODAL -->
+    <div
+      class="modal-backdrop"
+      id="video-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="video-modal-title"
+      hidden
+    >
+      <div class="modal-panel">
+        <div class="modal-header">
+          <span class="news-main__tag">Kanal YouTube</span>
+          <button type="button" class="modal-close" data-modal-close aria-label="Tutup">✕</button>
+        </div>
+        <h2 class="modal-title" id="video-modal-title"></h2>
+        <p class="news-main__excerpt">
+          Video resmi dokumentasi dan publikasi MAN Insan Cendekia Kota Palu.
+        </p>
+      </div>
+    </div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
